@@ -1,0 +1,134 @@
+{
+    "main":{
+        "name" : "Ariyanto Sitorus",
+        "description": "I am a Frontend Developer",
+        "image":"DSC.jpg",
+        "github":"https://github.com/ariyantositorus",
+        "project":"https://github.com/ariyantositorus",
+        "bio": "My name is Ariyanto Sitorus, a Frontend Developer with a strong passion for building modern, responsive, and user-friendly website interfaces. I enjoy challenges in the field of web development, especially in creating designs that are not only visually appealing but also provide an optimal user experience. I am committed to continuously improving my technical skills, learning new technologies, and contributing to development teams to create impactful digital solutions. With a background in frontend programming, I am accustomed to working with modern frameworks and tools.",
+        "contactmessage":"Hello, here I am",
+        "email": "ariyantositorus@gmail.com",
+        "phone": "0852-8197-8412",
+        "address":{
+            "street":"Jl.Ayahanda",
+            "city":"Medan",
+            "state":"North Sumatera",
+            "zip": "20118"
+        },
+        "website": "https://github.com/ariyantositorus",
+        "resumedownload":"https://github.com/ariyantositorus",
+        "social":[
+            {
+                "name": "facebook",
+                "url": "https://www.facebook.com/ary.reborn.35/",
+                "className": "fa fa-facebook"
+            },
+            {
+                "name":"twitter",
+                "url":"http://twitter.com",
+                "className":"fa fa-twitter"
+            },
+            {
+                "name":"linkedin",
+                "url":"https://www.linkedin.com/in/ariyanto-sitorus-882a04288/",
+                "className":"fa fa-linkedin"
+            },
+            {
+                "name":"instagram",
+                "url":"https://www.instagram.com/ary_sitorus17/",
+                "className":"fa fa-instagram"
+            },
+            {
+                "name":"github",
+                "url":"https://github.com/ariyantositorus",
+                "className":"fa fa-github"
+            }
+        ]
+    },
+    "resume" : {
+        "skillmessage":"Here you can create a short write-up of your skills to show off to employers",
+        "education" : [
+            {
+                "school": "Universitas Prima Indonesia",
+                "degree": "Bachelor degree of Informatics Engineering",
+                "graduated": "October 2025",
+                "description": "I participated in campus teaching activities and independent student exchanges"
+            },
+            {
+                "school": "SMK Negeri 1 Lumbanjulu",
+                "degree": "Computer Network Engineering",
+                "graduated": "May 2020",
+                "description": "I am joining computer olympiad"
+            }
+        ],
+        "work": [
+            {
+                "company" : "PMM 4 - Universitas Telkom Purwokerto",
+                "title" : "Exchange Student",
+                "years": "Februari 2024 - Juli 2024",
+                "description": "Engaged in academic and cultural exchange, completing a final project focused on web development and teamwork with cross-university peers."
+            }, {
+                "company": "Kampus Mengajar Program Batch 6",
+                "title" : "Teaching Assistant",
+                "years" : "Agustus 2023 - Desember 2023",
+                "description" : "Served as a teaching assistant in an elementary school, supported literacy and numeracy learning activities, guided students during classroom sessions, and developed simple technology-based learning media"
+            }
+
+        ],
+        "skills": [
+            {
+                "name" : "Java",
+                "level" : "70%"
+            },
+            {
+                "name" : "Python",
+                "level" : "90%"
+            },
+            {
+                "name" : "ReactJS",
+                "level" : "80%"
+            },
+            {
+                "name" : "PHP",
+                "level" : "90%"
+            },
+            {
+                "name" : "C++",
+                "level" :"70%"
+            },
+            {
+                "name" : "dart",
+                "level" : "60%"
+            }
+        ]
+    },
+    "portfolio":{
+        "projects": [
+            {
+                "title": "Mini Project Calculator",
+                "category": "My travel blog for my post-university",
+                "image": "01.jpg",
+                "url": "https://www.canadianwanderlust.com"
+            },
+            {
+                "title":"Movie Web App",
+                "category":"(offline now) A fighting gear company I started",
+                "image":"02.jpg",
+                "url":"http://www.timbakerdev.com"
+            },
+            {
+                "title":"My to-do list",
+                "category":"Website I built for a restaurant I like in Thailand",
+                "image":"03.jpg",
+                "url":"http://www.timbakerdev.com/originalthaifood.github.io"
+            },
+            {
+                "title":"quiz-web-app",
+                "category":"A React based resume website template",
+                "image":"04.jpg",
+                "url":"http://www.timbakerdev.com"
+            }
+        ]
+
+    }
+}
